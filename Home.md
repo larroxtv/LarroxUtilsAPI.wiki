@@ -6,3 +6,4 @@ You can use the Wiki in 2 ways.
 2. Use the List here:
 
 > [Implement it in your Project](https://github.com/copyandbuild/LarroxUtilsAPI/wiki/How-to-add-LarroxUtilsAPI-to-your-Project.)
+> [Use the BooleanManager](https://github.com/copyandbuild/LarroxUtilsAPI/wiki/BooleanManager)
