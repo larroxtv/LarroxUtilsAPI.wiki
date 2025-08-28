@@ -1,5 +1,6 @@
-### REPLACE `VERSION` WITH THE ACTUAL RELEASE VERSION!<br>
-### YOU FIND IT HERE: https://repo.larrox.dev/#/releases/dev/larrox/LarroxUtilsAPI
+> [!NOTE]
+> REPLACE `VERSION` WITH THE ACTUAL RELEASE VERSION!<br>
+> YOU FIND IT HERE: https://repo.larrox.dev/#/releases/dev/larrox/LarroxUtilsAPI
 
 ## MAVEN
 ```xml
