@@ -45,7 +45,7 @@ maven {
 implementation "dev.larrox:LarroxUtilsAPI:VERSION"
 ```
 
-## SBT - DONT REPORT ANY ERRORS
+## SBT
 ```sbt
 resolvers +=
   "larroxutils-releases"
