@@ -70,10 +70,10 @@ resolvers +=
 
 Explore the documentation for each utility:
 
-* [[⚡ ConfigManager](https://github.com/copyandbuild/LarroxUtilsAPI/wiki/ConfigManager)
-* [[🔧 TaskUtil](https://github.com/copyandbuild/LarroxUtilsAPI/wiki/Tasks)
-* [[📋 HashMapUtil](https://github.com/copyandbuild/LarroxUtilsAPI/wiki/HashMap)
-* [[✅ BooleanManager](https://github.com/copyandbuild/LarroxUtilsAPI/wiki/BooleanManager)
+* [⚡ ConfigManager](https://github.com/copyandbuild/LarroxUtilsAPI/wiki/ConfigManager)
+* [🔧 TaskUtil](https://github.com/copyandbuild/LarroxUtilsAPI/wiki/Tasks)
+* [📋 HashMapUtil](https://github.com/copyandbuild/LarroxUtilsAPI/wiki/HashMap)
+* [✅ BooleanManager](https://github.com/copyandbuild/LarroxUtilsAPI/wiki/BooleanManager)
 
 ---
 
