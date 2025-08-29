@@ -1,5 +1,3 @@
-# 📘 BooleanManager Wiki  
-
 The `BooleanManager` is a simple utility in **LarroxUtilsAPI** that allows you to check **true/false states** of the API.  
 It is mainly used to identify the current build type (e.g., Dev, Release, or LarroxDev).
 
