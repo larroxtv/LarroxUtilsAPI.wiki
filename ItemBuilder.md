@@ -1,6 +1,3 @@
-````markdown
-# 📘 ItemBuilder Wiki  
-
 The `ItemBuilder` is a utility in **LarroxUtilsAPI** that simplifies the creation of custom **ItemStacks** in Bukkit/Spigot.  
 It provides a fluent API to set names, lores, enchantments, flags, and even skull owners, making item creation **cleaner and more readable**.
 
