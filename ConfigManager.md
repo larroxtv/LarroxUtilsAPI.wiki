@@ -1,5 +1,3 @@
-# 📘 ConfigManager Wiki
-
 The `ConfigManager` is a simple utility class to handle **custom configuration files** (`.yml`) in your Spigot/Bukkit plugin.  
 It allows you to easily **load, save, and reload** YAML configuration files beyond the default `config.yml`.
 
